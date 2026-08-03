@@ -1,0 +1,37 @@
+{
+  "1486411779574726891": {
+    "members": {},
+    "ranks": [],
+    "rank_roles": {},
+    "blacklist": {},
+    "managers": [],
+    "config": {
+      "panel": {
+        "channel": 1530649600103415962,
+        "message": 1533912028744257629
+      }
+    },
+    "interviews": {},
+    "applications": {
+      "991693392209793034": {
+        "answers": {
+          "What is your name / what do you want to be called?": "ravin",
+          "How old are you and what timezone are you in?": "ue",
+          "How many hours per day can you be active in this server?": "111",
+          "Do you have previous moderation experience? Describe it.": "1",
+          "Why do you want to join our staff team?": "1",
+          "A member is spamming and insulting others \u2014 what do you do?": "1",
+          "Two staff members are arguing publicly \u2014 how do you handle it?": "1",
+          "Anything else we should know about you?": "1"
+        },
+        "at": 1785783601.1009555,
+        "status": "declined",
+        "guild": 1486411779574726891,
+        "via": "ticket",
+        "handled_by": 1281979928077926433,
+        "handled_at": 1785783642.066785,
+        "note": "Not"
+      }
+    }
+  }
+}

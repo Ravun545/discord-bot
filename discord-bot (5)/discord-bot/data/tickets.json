@@ -1,0 +1,35 @@
+{
+  "1486411779574726891": {
+    "category": null,
+    "logs": null,
+    "support_role": null,
+    "counter": 1,
+    "types": [
+      [
+        "General Support",
+        "Questions and general help",
+        "\u2753"
+      ],
+      [
+        "Report a User",
+        "Report rule breaking",
+        "\ud83d\udea8"
+      ],
+      [
+        "Staff Application",
+        "Apply to join the team",
+        "\ud83d\udccb"
+      ],
+      [
+        "Purchase / Billing",
+        "Buy or ask about products",
+        "\ud83d\udcb3"
+      ],
+      [
+        "Other",
+        "Anything else",
+        "\ud83d\udce8"
+      ]
+    ]
+  }
+}
